@@ -1,13 +1,3 @@
-<!--
-  ============================================================================
-  PERFIL DO GITHUB — Henrique Nastari
-  Este é o arquivo que o GitHub usa para montar o seu perfil.
-  Ele precisa estar em um repositório com o MESMO nome do seu usuário
-  (ex.: github.com/Henrique-Nastari/Henrique-Nastari) e o arquivo na raiz.
-  Substitua os itens marcados com  <!-- TODO -->  pelos seus dados reais.
-  ============================================================================
--->
-
 <!-- ============================== HEADER ============================== -->
 <div align="center">
   <img
@@ -67,7 +57,7 @@ My focus is on **secure-by-design development**, **defense automation**, and the
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=python,bash,linux,git,github,docker,mysql,postgres,js,html,css,aws,azure,tensorflow,pytorch&theme=dark&perline=8"
+    src="https://skillicons.dev/icons?i=bash,git,docker,go,js,ts,react,kotlin,flutter,python,tensorflow,pytorch&theme=dark&perline=8"
     alt="Languages and Tools" />
 </div>
 
