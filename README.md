@@ -12,7 +12,7 @@
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Henrique%20Nastari&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Analyst%20%7C%20Data%20Analyst&descAlignY=58&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Henrique%20Nastari&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevSecOps%20%7C%20Fullstack%20Developer&descAlignY=58&descSize=18"
     alt="Henrique Nastari" />
 </div>
 
@@ -20,7 +20,7 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=620&lines=Cybersecurity+Analyst;Data+Analyst;Secure-by-Design+Development;Defense+Automation;Machine+Learning+for+Offensive+%26+Defensive+Security"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=680&lines=DevSecOps+Engineer;Fullstack+Developer;Secure-by-Design+Development;Defense+Automation;Machine+Learning+for+Offensive+%26+Defensive+Security"
       alt="Typing SVG" />
   </a>
 </div>
@@ -30,14 +30,16 @@
 <!-- ============================== ABOUT ============================== -->
 ## 🛡️ About Me
 
-I am a **Cybersecurity Analyst** and **Data Analyst**, bridging the gap between building software and securing digital assets. Currently studying **Systems Analysis** at UPMH.
+I am a **DevSecOps Engineer** and **Fullstack Developer**, bridging the gap between building software and securing digital assets. Bachelor's degree in **Systems Analysis and Development** from **UFRN**.
 
 My focus is on **secure-by-design development**, **defense automation**, and the application of **machine learning** in both offensive and defensive security operations.
 
 - 🔭 &nbsp;Working on **security automation** & **threat detection**
+- 🚀 &nbsp;Building **fullstack applications** with a **secure-by-design** mindset
+- ⚙️ &nbsp;Automating **CI/CD pipelines** with **DevSecOps** practices
 - 🌱 &nbsp;Currently deepening my skills in **blue team / detection engineering**
 - 💡 &nbsp;Interested in **AppSec**, **Data Science** and **ML for security**
-- 🤝 &nbsp;Open to collaborate on **security tooling** and **data projects**
+- 🤝 &nbsp;Open to collaborate on **security tooling**, **fullstack apps** and **data projects**
 
 <br />
 
